@@ -4,7 +4,8 @@ import { readFileSync, writeFileSync, existsSync, mkdirSync } from "node:fs";
 import { resolve, dirname } from "node:path";
 
 const API_BASE = "https://integrate.api.nvidia.com/v1";
-const MODELS = ["nvidia/nemotron-3-ultra-550b-a55b"];
+// nemotron-3-ultra often drops the connection before replying, so try the faster model first.
+const MODELS = ["nvidia/nemotron-3.5-lightning-30b-a3b", "nvidia/nemotron-3-ultra-550b-a55b"];
 const MAX_TOKENS = 16384;
 const TIMEOUT_MS = 480_000;
 

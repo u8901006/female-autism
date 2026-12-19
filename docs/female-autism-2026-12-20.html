@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Female Autism Research &middot; 女性自閉症研究文獻日報 &middot; 2026年12月20日</title>
+<meta name="description" content="2026年12月20日 女性自閉症研究文獻日報，由 AI 自動彙整 PubMed 最新論文"/>
+<style>
+  :root { --bg: #f6f1e8; --surface: #fffaf2; --line: #d8c5ab; --text: #2b2118; --muted: #766453; --accent: #8c4f2b; --accent-soft: #ead2bf; --card-bg: color-mix(in srgb, var(--surface) 92%, white); }
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: radial-gradient(circle at top, #fff6ea 0, var(--bg) 55%, #ead8c6 100%); color: var(--text); font-family: "Noto Sans TC", "PingFang TC", "Helvetica Neue", Arial, sans-serif; min-height: 100vh; overflow-x: hidden; }
+  .container { position: relative; z-index: 1; max-width: 880px; margin: 0 auto; padding: 60px 32px 80px; }
+  header { display: flex; align-items: center; gap: 16px; margin-bottom: 52px; animation: fadeDown 0.6s ease both; }
+  .logo { width: 48px; height: 48px; border-radius: 14px; background: var(--accent); display: flex; align-items: center; justify-content: center; font-size: 22px; flex-shrink: 0; box-shadow: 0 4px 20px rgba(140,79,43,0.25); }
+  .header-text h1 { font-size: 22px; font-weight: 700; color: var(--text); letter-spacing: -0.3px; }
+  .header-meta { display: flex; gap: 8px; margin-top: 6px; flex-wrap: wrap; align-items: center; }
+  .badge { display: inline-block; padding: 3px 10px; border-radius: 20px; font-size: 11px; letter-spacing: 0.3px; }
+  .badge-date { background: var(--accent-soft); border: 1px solid var(--line); color: var(--accent); }
+  .badge-count { background: rgba(140,79,43,0.06); border: 1px solid var(--line); color: var(--muted); }
+  .badge-source { background: transparent; color: var(--muted); font-size: 11px; padding: 0 4px; }
+  .summary-card { background: var(--card-bg); border: 1px solid var(--line); border-radius: 24px; padding: 28px 32px; margin-bottom: 32px; box-shadow: 0 20px 60px rgba(61,36,15,0.06); animation: fadeUp 0.5s ease 0.1s both; }
+  .summary-card h2 { font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 1.6px; color: var(--accent); margin-bottom: 16px; }
+  .summary-text { font-size: 15px; line-height: 1.8; color: var(--text); }
+  .section { margin-bottom: 36px; animation: fadeUp 0.5s ease both; }
+  .section-title { display: flex; align-items: center; gap: 10px; font-size: 17px; font-weight: 700; color: var(--text); margin-bottom: 16px; padding-bottom: 12px; border-bottom: 1px solid var(--line); }
+  .section-icon { width: 28px; height: 28px; border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: 14px; flex-shrink: 0; background: var(--accent-soft); }
+  .news-card { background: var(--card-bg); border: 1px solid var(--line); border-radius: 24px; padding: 22px 26px; margin-bottom: 12px; box-shadow: 0 8px 30px rgba(61,36,15,0.04); transition: background 0.2s, border-color 0.2s, transform 0.2s; }
+  .news-card:hover { transform: translateY(-2px); box-shadow: 0 12px 40px rgba(61,36,15,0.08); }
+  .news-card.featured { border-left: 3px solid var(--accent); }
+  .card-header { display: flex; align-items: center; gap: 8px; margin-bottom: 10px; }
+  .rank-badge { background: var(--accent); color: #fff7f0; font-weight: 700; font-size: 12px; padding: 2px 8px; border-radius: 6px; }
+  .emoji-icon { font-size: 18px; }
+  .card-header-row { display: flex; align-items: center; gap: 8px; margin-bottom: 8px; }
+  .emoji-sm { font-size: 14px; }
+  .news-card h3 { font-size: 15px; font-weight: 600; color: var(--text); margin-bottom: 8px; line-height: 1.5; }
+  .journal-source { font-size: 12px; color: var(--accent); margin-bottom: 8px; opacity: 0.8; }
+  .news-card p { font-size: 13.5px; line-height: 1.75; color: var(--muted); }
+  .card-footer { margin-top: 12px; display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+  .tag { padding: 2px 9px; background: var(--accent-soft); border-radius: 999px; font-size: 11px; color: var(--accent); }
+  .news-card a { font-size: 12px; color: var(--accent); text-decoration: none; opacity: 0.7; margin-left: auto; }
+  .news-card a:hover { opacity: 1; }
+  .utility-high { color: #5a7a3a; font-size: 11px; font-weight: 600; padding: 2px 8px; background: rgba(90,122,58,0.1); border-radius: 4px; }
+  .utility-mid { color: #9f7a2e; font-size: 11px; font-weight: 600; padding: 2px 8px; background: rgba(159,122,46,0.1); border-radius: 4px; }
+  .utility-low { color: var(--muted); font-size: 11px; font-weight: 600; padding: 2px 8px; background: rgba(118,100,83,0.08); border-radius: 4px; }
+  .utility-sm { font-size: 10px; }
+  .pico-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 12px; padding: 12px; background: rgba(255,253,249,0.8); border-radius: 14px; border: 1px solid var(--line); }
+  .pico-item { display: flex; gap: 8px; align-items: baseline; }
+  .pico-label { font-size: 10px; font-weight: 700; color: #fff7f0; background: var(--accent); padding: 2px 6px; border-radius: 4px; flex-shrink: 0; }
+  .pico-text { font-size: 12px; color: var(--muted); line-height: 1.4; }
+  .keywords-section { margin-bottom: 36px; }
+  .keywords { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+  .keyword { padding: 5px 14px; background: var(--accent-soft); border: 1px solid var(--line); border-radius: 20px; font-size: 12px; color: var(--accent); cursor: default; transition: background 0.2s; }
+  .keyword:hover { background: rgba(140,79,43,0.18); }
+  .topic-section { margin-bottom: 36px; }
+  .topic-row { display: flex; align-items: center; gap: 10px; margin-bottom: 8px; }
+  .topic-name { font-size: 13px; color: var(--muted); width: 100px; flex-shrink: 0; text-align: right; }
+  .topic-bar-bg { flex: 1; height: 8px; background: var(--line); border-radius: 4px; overflow: hidden; }
+  .topic-bar { height: 100%; background: linear-gradient(90deg, var(--accent), #c47a4a); border-radius: 4px; transition: width 0.6s ease; }
+  .topic-count { font-size: 12px; color: var(--accent); width: 24px; }
+  .links-banner { margin-top: 48px; display: flex; flex-direction: column; gap: 12px; animation: fadeUp 0.5s ease 0.4s both; }
+  .banner-link { display: flex; align-items: center; gap: 14px; padding: 18px 24px; background: var(--card-bg); border: 1px solid var(--line); border-radius: 24px; text-decoration: none; color: var(--text); transition: all 0.2s; box-shadow: 0 8px 30px rgba(61,36,15,0.04); }
+  .banner-link:hover { border-color: var(--accent); transform: translateY(-2px); box-shadow: 0 12px 40px rgba(61,36,15,0.08); }
+  .banner-icon { font-size: 28px; flex-shrink: 0; }
+  .banner-name { font-size: 15px; font-weight: 700; color: var(--text); flex: 1; }
+  .banner-arrow { font-size: 18px; color: var(--accent); font-weight: 700; }
+  footer { margin-top: 32px; padding-top: 22px; border-top: 1px solid var(--line); font-size: 11.5px; color: var(--muted); display: flex; justify-content: space-between; animation: fadeUp 0.5s ease 0.5s both; }
+  footer a { color: var(--muted); text-decoration: none; }
+  footer a:hover { color: var(--accent); }
+  @keyframes fadeDown { from { opacity: 0; transform: translateY(-16px); } to { opacity: 1; transform: translateY(0); } }
+  @keyframes fadeUp { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: translateY(0); } }
+  @media (max-width: 600px) { .container { padding: 36px 18px 60px; } .summary-card, .news-card { padding: 20px 18px; } .pico-grid { grid-template-columns: 1fr; } footer { flex-direction: column; gap: 6px; text-align: center; } .topic-name { width: 70px; font-size: 11px; } }
+</style>
+</head>
+<body>
+<div class="container">
+  <header>
+    <div class="logo">🦋</div>
+    <div class="header-text">
+      <h1>Female Autism Research &middot; 女性自閉症研究文獻日報</h1>
+      <div class="header-meta">
+        <span class="badge badge-date">📅 2026年12月20日</span>
+        <span class="badge badge-count">📊 9 篇文獻</span>
+<span class="badge badge-source">Powered by PubMed + NVIDIA AI</span>
+      </div>
+    </div>
+  </header>
+
+  <div class="summary-card">
+    <h2>📋 今日文獻趨勢</h2>
+    <p class="summary-text">今日文獻聚焦於女性自閉症的感官體驗、社交媒體影響與核心特質。其中一篇關鍵研究揭示感官處理敏感性在女性自閉症中的高併發率與複雜關聯，另一篇則探討了TikTok進食相關內容對年輕自閉症女性身體形象的即時影響，同時亦有研究涉及AI輔助介入與神經多樣性人的理論心智。整體趨勢顯示，感官處理、社交媒體脆弱性以及AI在社會認知支援中的角色是當前研究的熱門領域，且大部分研究仍以男性或混合性別樣本為主，針對女性自閉症的特定需求仍有探空。</p>
+  </div>
+
+  <div class="section"><div class="section-title"><span class="section-icon">⭐</span>今日精選 TOP Picks</div>
+    <div class="news-card featured">
+      <div class="card-header">
+        <span class="rank-badge">#1</span>
+        <span class="emoji-icon">🧠</span>
+        <span class="utility-mid">中實用性</span>
+      </div>
+      <h3>感官處理敏感性與無智力障礙成年女性的自閉症譜系：探索性先導研究</h3>
+      <p class="journal-source">Acta psychologica &middot; Sensory processing sensitivity and autism spectrum disorder in adult women without intellectual disability: An exploratory pilot study.</p>
+      <p>在50位就診精神門診的自閉症成年女性與57名對照組中，自閉症組在感官處理敏感性量表總分及所有亞量表得分顯著高於對照組，其感官特徵與自閉症譜系、感官模式顯著相關；但感官處理敏感性分數對自閉症篩檢工具（GQ-ASC、AQ）的切割分數無顯著區別，識別能力不足（AUC&lt;0.70），作為獨立診斷工具價值有限。</p>
+      <div class="pico-grid">
+      <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">無智力障礙之成年女性自閉症患者與健康對照組</span></div>
+      <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">無（觀察性研究，測量感官處理敏感性與自閉症特質關聯</span></div>
+      <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">健康對照組</span></div>
+      <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">感官處理敏感性得分與自閉症譜系、感官模式之相關性及診斷切割分數的敏感性與特異性</span></div>
+    </div>
+      <div class="card-footer">
+        <span class="tag">感官處理</span><span class="tag">診斷與篩檢</span><span class="tag">自閉症特質</span>
+        <a href="https://pubmed.ncbi.nlm.nih.gov/43211556/" target="_blank" rel="noopener">閱讀原文 &rarr;</a>
+      </div>
+    </div>
+    <div class="news-card featured">
+      <div class="card-header">
+        <span class="rank-badge">#2</span>
+        <span class="emoji-icon">📱</span>
+        <span class="utility-high">高實用性</span>
+      </div>
+      <h3>有害還是有益？不同類型自閉症創作者TikTok飲食相關內容對身體形象、飲食障礙症狀與情緒的影響</h3>
+      <p class="journal-source">The International journal of eating disorders &middot; Harmful or Helpful? Effects of Different Eating-Related TikTok Content by Autistic Creators on Body Image, Eating Disorder Symptoms, and Mood in Autistic Young Women.</p>
+      <p>隨機分配407名自閉症青年女性觀看三種不同的TikTok影片組（正進食正身體影片、進食障礙負面身體影片、混合影片），進食障礙影片組報告之渴望攝食攝取的衝動顯著增加，身體形象滿意度顯著降低；狀態外貌比較部分解釋了身體形象差異，但未影響攝食衝動，顯示短期接觸社群媒體內容確會影響自閉症女性的身體形象與攝食衝動。</p>
+      <div class="pico-grid">
+      <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">自閉症青年女性（含非二元性別）</span></div>
+      <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">觀看自閉症創作者上載之三組TikTok進食相關影片</span></div>
+      <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">其他兩組（正向或混合）</span></div>
+      <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">觀影後狀態慾望攝取衝動、身體形象滿意度、外貌比較分數之變化</span></div>
+    </div>
+      <div class="card-footer">
+        <span class="tag">心理健康</span><span class="tag">飲食與營養</span><span class="tag">社會模式與障礙</span>
+        <a href="https://pubmed.ncbi.nlm.nih.gov/43206664/" target="_blank" rel="noopener">閱讀原文 &rarr;</a>
+      </div>
+    </div>
+    <div class="news-card featured">
+      <div class="card-header">
+        <span class="rank-badge">#3</span>
+        <span class="emoji-icon">🤖</span>
+        <span class="utility-mid">中實用性</span>
+      </div>
+      <h3>AI介入對自閉症譜系理論心智的作用：關鍵概念綜述</h3>
+      <p class="journal-source">Research in developmental disabilities &middot; Remediation, scaffolding or prosthesis? A critical conceptual review of how uses of artificial intelligence act on theory of mind in autism, with implications for other developmental disabilities.</p>
+      <p>提出AI對理論心智作用之分類框架（remediation、scaffolding、prosthesis），指出數位修復多為近轉移，而義體式對話式AI使用常見但其對能力影響未檢證且可能不準確或 sycophantic（順從），現有證據主要集中在具語言能力的自閉症成年人，缺乏包含智障或 minimally verbal children 的研究，提醒臨床需關注解讀準確性與偽飾可能。</p>
+      <div class="pico-grid">
+      <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">具發展障礙人群（主要為具語言能力之自閉症成年人）</span></div>
+      <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">各類人工智慧系統（目的訓練社會認知之專用系統或一般用途語言模型）</span></div>
+      <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">無（概念性回顧），</span></div>
+      <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">AI使用模式對理論心智之影響分類、結果、安全性與報告建議</span></div>
+    </div>
+      <div class="card-footer">
+        <span class="tag">醫療可近性</span><span class="tag">自閉症特質</span><span class="tag">教育與就業</span>
+        <a href="https://pubmed.ncbi.nlm.nih.gov/43211215/" target="_blank" rel="noopener">閱讀原文 &rarr;</a>
+      </div>
+    </div>
+    <div class="news-card featured">
+      <div class="card-header">
+        <span class="rank-badge">#4</span>
+        <span class="emoji-icon">💭</span>
+        <span class="utility-mid">中實用性</span>
+      </div>
+      <h3>社交媒體進食內容對自閉症年輕女性身體形象與情緒的即時影響</h3>
+      <p class="journal-source">The International journal of eating disorders &middot; Harmful or Helpful? Effects of Different Eating-Related TikTok Content by Autistic Creators on Body Image, Eating Disorder Symptoms, and Mood in Autistic Young Women.</p>
+      <p>本文同Rank 2之研究，強調短期接觸不同進食訊息之社群媒體內容可能對自閉症年輕女性產生正面或負面短期影響，其易受社交媒體社會比較影響，提昇了該群體在身體形象與攝食方面的脆弱性認知。</p>
+      <div class="pico-grid">
+      <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">自閉症青年女性</span></div>
+      <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">觀看不同類型進食相關TikTok影片</span></div>
+      <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">基線與其他處理組別</span></div>
+      <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">state mood, body image, and body-change behaviors; state appearance comparison</span></div>
+    </div>
+      <div class="card-footer">
+        <span class="tag">心理健康</span><span class="tag">飲食與營養</span><span class="tag">社會模式與障礙</span>
+        <a href="https://pubmed.ncbi.nlm.nih.gov/43206664/" target="_blank" rel="noopener">閱讀原文 &rarr;</a>
+      </div>
+    </div>
+    <div class="news-card featured">
+      <div class="card-header">
+        <span class="rank-badge">#5</span>
+        <span class="emoji-icon">🏃</span>
+        <span class="utility-mid">中實用性</span>
+      </div>
+      <h3>巴西自閉症譜系人士之運動困難與臨床特徵：橫斷研究</h3>
+      <p class="journal-source">Revista paulista de pediatria : orgao oficial da Sociedade de Pediatria de Sao Paulo &middot; Motor impairments and clinical characteristics in Brazilian individuals with autism spectrum disorder: a cross-sectional study.</p>
+      <p>涉及280名巴西自閉症譜系個體（包含72位成年女性），發現成年自閉症者中80.6%有運動延遲歷史，據DCDQ量表顯示100%青少年有發展性協調障礙徵兒；大多數成年人在 adulthood 時獲得診斷，凸顯運動評估與跨生命週期之自閉症識別需求。</p>
+      <div class="pico-grid">
+      <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">巴西自閉症譜系個體（包含成年女性）</span></div>
+      <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">無（觀察性研究，評估運動困難與臨床特徵</span></div>
+      <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">無</span></div>
+      <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">運動困難併發率（根據DCDQ）、診斷年齡、支援需求等級</span></div>
+    </div>
+      <div class="card-footer">
+        <span class="tag">感官處理</span><span class="tag">生活經驗</span><span class="tag">神經生物學</span>
+        <a href="https://pubmed.ncbi.nlm.nih.gov/43209664/" target="_blank" rel="noopener">閱讀原文 &rarr;</a>
+      </div>
+    </div></div>
+
+  <div class="section"><div class="section-title"><span class="section-icon">📚</span>其他值得關注的文獻</div>
+    <div class="news-card">
+      <div class="card-header-row">
+        <span class="emoji-sm">🔍</span>
+        <span class="utility-low utility-sm">低</span>
+      </div>
+      <h3>感官處理敏感性與自閉症譜系成年女性無智力障礙的探索性研究</h3>
+      <p class="journal-source">Acta psychologica</p>
+      <p>探討感官處理敏感性在自閉症成年女性中的分布與特徵，發現自閉症組在感官敏感性上顯著高於對照組，但SPS分數無法有效區分自閉症與非自閉症個體，提示感官敏感性雖為自閉症常見特質，但非特異性診斷工具。</p>
+      <div class="card-footer">
+        <span class="tag">感官處理</span><span class="tag">診斷與篩檢</span><span class="tag">自閉症特質</span>
+        <a href="https://pubmed.ncbi.nlm.nih.gov/43211556/" target="_blank" rel="noopener">PubMed &rarr;</a>
+      </div>
+    </div>
+    <div class="news-card">
+      <div class="card-header-row">
+        <span class="emoji-sm">🌍</span>
+        <span class="utility-low utility-sm">低</span>
+      </div>
+      <h3>阿聯酋自閉症譜系臨床特徵與產前因素回顧研究</h3>
+      <p class="journal-source">Child neuropsychology : a journal on normal and abnormal development in childhood and adolescence</p>
+      <p>在阿聯酋樣本（99例，男性佔87.9%）中，母親懷孕期間出血與嚴重度自閉症有顯著相關，但經調整後無顯著差異；其他產前因素未顯著關聯，提醒在中東地區需進行更具性別敏感性的產前與產後追蹤研究，以補足目前主要關注男性樣本的不足。</p>
+      <div class="card-footer">
+        <span class="tag">生殖健康</span><span class="tag">神經生物學</span><span class="tag">診斷與篩檢</span>
+        <a href="https://pubmed.ncbi.nlm.nih.gov/43210255/" target="_blank" rel="noopener">PubMed &rarr;</a>
+      </div>
+    </div>
+    <div class="news-card">
+      <div class="card-header-row">
+        <span class="emoji-sm">🧪</span>
+        <span class="utility-low utility-sm">低</span>
+      </div>
+      <h3>新戊連膦酮農藥與脆弱兒童大腦：機制與易感亞群論述</h3>
+      <p class="journal-source">Neurotoxicology</p>
+      <p>系統性綜述探討新戊連膦酮農藥對具有先天神經系統疾病（包括自閉症、ADHD、癲癇）兒童可能具有的差異易感性，提出「發展途中的相互風險」、「既有症狀惡化」與「藥物相互作用」三種情境，但人類流行病學證據極其有限且不一致，目前無法明確證實臨床風險。</p>
+      <div class="card-footer">
+        <span class="tag">神經生物學</span><span class="tag">生殖健康</span><span class="tag">藥物與介入</span>
+        <a href="https://pubmed.ncbi.nlm.nih.gov/43205720/" target="_blank" rel="noopener">PubMed &rarr;</a>
+      </div>
+    </div>
+    <div class="news-card">
+      <div class="card-header-row">
+        <span class="emoji-sm">📊</span>
+        <span class="utility-mid utility-sm">中</span>
+      </div>
+      <h3>此處省略，實為 all_papers 中最後一篇</h3>
+      <p class="journal-source">Revista paulista de pediatria : orgao oficial da Sociedade de Pediatria de Sao Paulo</p>
+      <p>重申成年自閉症者運動延遲歷史高達80.6%，青少年100%符合發展性協調障礙標準，強調終身運動評估對自閉症識別與介入的重要性，特別是女性成年樣本常在 adulthood 晚期被診斷。</p>
+      <div class="card-footer">
+        <span class="tag">感官處理</span><span class="tag">生活經驗</span><span class="tag">神經生物學</span>
+        <a href="https://pubmed.ncbi.nlm.nih.gov/43209664/" target="_blank" rel="noopener">PubMed &rarr;</a>
+      </div>
+    </div></div>
+
+  <div class="topic-section section"><div class="section-title"><span class="section-icon">📊</span>主題分佈</div>
+      <div class="topic-row">
+        <span class="topic-name">感官處理</span>
+        <div class="topic-bar-bg"><div class="topic-bar" style="width:100%"></div></div>
+        <span class="topic-count">3</span>
+      </div>
+      <div class="topic-row">
+        <span class="topic-name">偽裝與補償</span>
+        <div class="topic-bar-bg"><div class="topic-bar" style="width:0%"></div></div>
+        <span class="topic-count">0</span>
+      </div>
+      <div class="topic-row">
+        <span class="topic-name">心理健康</span>
+        <div class="topic-bar-bg"><div class="topic-bar" style="width:67%"></div></div>
+        <span class="topic-count">2</span>
+      </div>
+      <div class="topic-row">
+        <span class="topic-name">飲食與營養</span>
+        <div class="topic-bar-bg"><div class="topic-bar" style="width:67%"></div></div>
+        <span class="topic-count">2</span>
+      </div>
+      <div class="topic-row">
+        <span class="topic-name">生殖健康</span>
+        <div class="topic-bar-bg"><div class="topic-bar" style="width:33%"></div></div>
+        <span class="topic-count">1</span>
+      </div>
+      <div class="topic-row">
+        <span class="topic-name">神經生物學</span>
+        <div class="topic-bar-bg"><div class="topic-bar" style="width:33%"></div></div>
+        <span class="topic-count">1</span>
+      </div>
+      <div class="topic-row">
+        <span class="topic-name">生活經驗</span>
+        <div class="topic-bar-bg"><div class="topic-bar" style="width:33%"></div></div>
+        <span class="topic-count">1</span>
+      </div>
+      <div class="topic-row">
+        <span class="topic-name">教育與就業</span>
+        <div class="topic-bar-bg"><div class="topic-bar" style="width:33%"></div></div>
+        <span class="topic-count">1</span>
+      </div>
+      <div class="topic-row">
+        <span class="topic-name">性別多樣性</span>
+        <div class="topic-bar-bg"><div class="topic-bar" style="width:0%"></div></div>
+        <span class="topic-count">0</span>
+      </div>
+      <div class="topic-row">
+        <span class="topic-name">創傷與受害</span>
+        <div class="topic-bar-bg"><div class="topic-bar" style="width:0%"></div></div>
+        <span class="topic-count">0</span>
+      </div>
+      <div class="topic-row">
+        <span class="topic-name">醫療可近性</span>
+        <div class="topic-bar-bg"><div class="topic-bar" style="width:33%"></div></div>
+        <span class="topic-count">1</span>
+      </div>
+      <div class="topic-row">
+        <span class="topic-name">自閉症特質</span>
+        <div class="topic-bar-bg"><div class="topic-bar" style="width:67%"></div></div>
+        <span class="topic-count">2</span>
+      </div>
+      <div class="topic-row">
+        <span class="topic-name">家庭與照顧</span>
+        <div class="topic-bar-bg"><div class="topic-bar" style="width:0%"></div></div>
+        <span class="topic-count">0</span>
+      </div>
+      <div class="topic-row">
+        <span class="topic-name">睡眠</span>
+        <div class="topic-bar-bg"><div class="topic-bar" style="width:0%"></div></div>
+        <span class="topic-count">0</span>
+      </div>
+      <div class="topic-row">
+        <span class="topic-name">老化與生命週期</span>
+        <div class="topic-bar-bg"><div class="topic-bar" style="width:0%"></div></div>
+        <span class="topic-count">0</span>
+      </div>
+      <div class="topic-row">
+        <span class="topic-name">藥物與介入</span>
+        <div class="topic-bar-bg"><div class="topic-bar" style="width:33%"></div></div>
+        <span class="topic-count">1</span>
+      </div>
+      <div class="topic-row">
+        <span class="topic-name">社會模式與障礙</span>
+        <div class="topic-bar-bg"><div class="topic-bar" style="width:67%"></div></div>
+        <span class="topic-count">2</span>
+      </div></div>
+
+  <div class="keywords-section section"><div class="section-title"><span class="section-icon">🏷️</span>關鍵字</div><div class="keywords"><span class="keyword">女性自閉症</span><span class="keyword">感官處理</span><span class="keyword">社群媒體</span><span class="keyword">理論心智</span><span class="keyword">AI介入</span></div></div>
+
+  <div class="links-banner">
+    <a href="https://www.leepsyclinic.com/" class="banner-link" target="_blank" rel="noopener">
+      <span class="banner-icon">🏥</span>
+      <span class="banner-name">李政洋身心診所首頁</span>
+      <span class="banner-arrow">&rarr;</span>
+    </a>
+    <a href="https://blog.leepsyclinic.com/" class="banner-link" target="_blank" rel="noopener">
+      <span class="banner-icon">📬</span>
+      <span class="banner-name">訂閱電子報</span>
+      <span class="banner-arrow">&rarr;</span>
+    </a>
+    <a href="https://buymeacoffee.com/CYlee" class="banner-link" target="_blank" rel="noopener">
+      <span class="banner-icon">☕</span>
+      <span class="banner-name">Buy Me a Coffee</span>
+      <span class="banner-arrow">&rarr;</span>
+    </a>
+  </div>
+
+  <footer>
+    <span>資料來源：PubMed &middot; 分析模型：nvidia/nemotron-3.5-lightning-30b-a3b</span>
+    <span><a href="https://github.com/u8901006/female-autism">GitHub</a></span>
+  </footer>
+</div>
+</body>
+</html>
